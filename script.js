@@ -3,7 +3,7 @@
 const links = {
   github: "https://github.com/Karthikg08/",
   linkedin: "https://www.linkedin.com/in/karthikg12/",
-  instagram: "https://www.instagram.com/kxrthi.k._/"
+  instagram: "https://www.instagram.com/_kxrthi.k/"
 };
 
 document.querySelectorAll(".github-link").forEach(link => {link.href =links.github});
@@ -13,7 +13,7 @@ document.querySelectorAll(".instagram-link").forEach(link => {link.href =links.i
 // ======= typo animation ======
 const phrases = [
      "Quick Learner.",
-     "Creative Thinker.",
+     "Adaptable.",
      "Problem Solver.",
     ];
 

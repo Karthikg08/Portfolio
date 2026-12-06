@@ -4,7 +4,7 @@
     box-sizing: border-box; 
 }
 body{
-    font-family: apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     margin: 0;
     width: 100%;
     overflow-x: hidden;
@@ -64,7 +64,7 @@ section {
 
 /* header */
 .header{
-    position: fixed;
+    position: fixed;    
     top: 0;
     left: 0;
     right: 0;
@@ -75,20 +75,21 @@ section {
     height: 70px;
     width: 100%;
     padding: 0 20px;
-    background-color: rgb(20, 20, 20);
+    background-color: #171717;
     color: whitesmoke;
-    box-shadow: 0 5px 50px rgba(20, 20, 20, 0.959);
+    box-shadow: 0 5px 50px #171717;
     
 }
 
 .header-title{
-    background: linear-gradient(90deg, #fdf8aa);
+    background: linear-gradient(90deg, #ffffff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     text-decoration: none;
     font-size: 20px;
     font-weight:700 ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 
@@ -236,13 +237,11 @@ section {
   width: 0;
   height: 2px;
   
-  background-color: #3ec2ff;
+  background-color: #ff3e3e;
   transition: all 0.3s ease;
   transform: translateX(-50%);
 }
-.navtext:hover {
-    color: #e3eea2;  /* ← ADD THIS (change to blue) */
-}
+
 
 .navtext:hover::after {
   width: 100%;
@@ -253,7 +252,7 @@ section {
 
 /* home section */
 .home{
-    background: linear-gradient(150deg, #8fd8eb, #180e0b, #06131b);
+    background: linear-gradient(90deg, #010311, #010013);
     margin-top: 70px;
     display: grid;
     grid-template-columns: 2fr 3fr;
@@ -298,20 +297,19 @@ section {
     gap: 5px;
     padding: 20px;
     
+        
 }
 .mynameup{
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: whitesmoke;
     font-size: 1.5rem;
-    font-weight:500;
+    font-weight:530;
 }
 .myname{
-    background: linear-gradient(90deg, #eaff74, #dbdbc7);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+    color: #e70000;
   background-clip: text;
     font-size: clamp(1.5rem, 5vw, 2rem);
-    font-weight: 500;
+    font-weight: 600;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 .cursor::after {
@@ -337,6 +335,7 @@ section {
     justify-content: center;
     align-items: start;
     
+    
 }
 .frtendnm{
     color:rgb(0, 255, 115);
@@ -361,7 +360,6 @@ section {
     border: 2px solid rgba(255, 251, 195, 0.938);
     transition: transform 0.3s ease-in-out;   
     text-decoration: none; 
-    
     background-color: transparent;
     color: rgb(253, 252, 185);
     border-radius: 50%;
@@ -371,9 +369,8 @@ section {
 .logo a:hover {
     cursor: pointer;
     color: rgb(255, 255, 255);
-    
     transform: scale(1.2) translateZ(50px) ;
-    box-shadow: 0 5px 20px rgb(30, 30, 31);
+    
 }
 
 .butns {
@@ -461,7 +458,7 @@ section {
 
 /*======== skill sec ============*/
 .skills{
-    background:transparent;
+    background-color:#040416;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -519,7 +516,7 @@ section {
       border-radius: 999px;
       font-weight: 500;
     }
-    .level-expert      { background: #E1F5EE; color: #085041; }
+    .level-expert      { background: #E1F5EE; color: #01221b; }
    
     .skill-name {
       font-size: 14px;
@@ -540,7 +537,7 @@ section {
       width: 0%;
       transition: width 5s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .fill-expert      { background: #1d9e53; }
+    .fill-expert      { background: #39c95A; }
     .fill-advanced    { background: #378ADD; }
     .fill-intermediate { background: #EF9F27; }
  
@@ -549,12 +546,12 @@ section {
 
 /* ==================== project section ================= */
 .projects{
-    background:transparent;
+    background-color: #0f0f1f;
     display: flex;
     flex-direction: column;
     align-items: center;
     flex-wrap: wrap;
-    padding: 2rem;
+    padding: 2rem;  
     overflow: hidden;
     
 }
@@ -582,17 +579,22 @@ section {
 
 
 .project-card.featured {
-    border: 2px solid #503427;
+    border: 2px solid #373a2a;
 }
 .project-card {
     background: #fffffff3;
-    
-    border-radius: 8px;
+     box-shadow: 0 40px 30px #3335bd5b;
+    border-radius: 10px;
     padding: 1.25rem;
     display: flex;
     flex-direction: column;
     gap: 12px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover{    
+  transform:   scale(1.05) translateZ(50px) ;
+  box-shadow: 0 10px 20px #3335bd6c;
+    
 }
 
 .ti {
@@ -685,11 +687,7 @@ section {
     border-color: rgba(0, 0, 0, 0.35);
     color: #1a1a1a;
 }
-.project-card:hover{    
-  transform:   scale(1.05) translateZ(50px) ;
-  box-shadow: 0 10px 20px rgba(111, 219, 252, 0.705);
-    border: 2px solid  #0f4061;
-}
+
  .card-points::-webkit-scrollbar {
       width: 3px;
     }
@@ -736,7 +734,7 @@ section {
 
 
 .contact {
-    background:transparent;
+    background-color: #000720d8;
     border-radius: 0;
     display: flex;
     flex-direction: row;
