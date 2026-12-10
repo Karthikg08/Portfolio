@@ -12,9 +12,9 @@ document.querySelectorAll(".instagram-link").forEach(link => {link.href =links.i
    
 // ======= typo animation ======
 const phrases = [
-     "Quick Learner.",
-     "Adaptable.",
-     "Problem Solver.",
+    "Problem Solver.",
+    "Quick learner.",
+     "Adaptability.",
     ];
 
     let phraseIndex = 0;
@@ -209,7 +209,7 @@ function showMessage(text, type) {
 }
 
 // ----------------- sidebar toggle --------------/
-
+/*
  const menuToggle = document.getElementById('menuToggle');
         const nav = document.getElementById('sidebar');
         const navOverlay = document.getElementById('navOverlay');
@@ -265,5 +265,5 @@ function showMessage(text, type) {
             }
         });
     
-    
+    */
 
