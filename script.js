@@ -172,7 +172,6 @@ async function handleSubmit(event) {
             {
                 from_name: name,
                 from_email: email,
-                to_email: "karthikig07@gmail.com",  // Your email where you want to receive messages
                 subject: subject,
                 message: message,
                 name: name,
